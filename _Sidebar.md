@@ -15,3 +15,8 @@
 - [Infrastructure](Infrastructure)
 - [CICD Workflow](CICD-Workflow)
 - [CICD Roadmap](CICD-Roadmap)
+
+---
+
+[Repository](https://github.com/tuannamtruong/Gaku) ·
+[README](https://github.com/tuannamtruong/Gaku#readme)
